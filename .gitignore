@@ -1,0 +1,10 @@
+*.sqlite*
+node_modules/
+dist/
+/page.mjs
+.openai/
+.wrangler/
+.env
+.env.*
+.dev.vars*
+.DS_Store

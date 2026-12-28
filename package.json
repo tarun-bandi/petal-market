@@ -1,0 +1,15 @@
+{
+  "name": "petal-market",
+  "description": "Draft flowers with friends in a browser, with a shared table and up to six phones.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node build.mjs && node local.mjs",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test.mjs && node clients.mjs"
+  }
+}
